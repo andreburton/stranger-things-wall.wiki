@@ -1,6 +1,8 @@
 # Overview
 This code is used to help implement a Stranger Things (season one) inspired alphabet wall.  The alphabet wall accepts and displays SMS text messages with help from a Raspberry Pi 3, electrical components, some Node JS packages, a set of addressable lights and some cloud-based services. There are other useful sites and projects that provide details on how to create an alphabet wall but I created this project to animate the alphabet wall to 1. meet my specific SMS and animation needs and 2. run on Node JS and a Raspberry Pi 3.  For more about the Stranger Things themed party the final alphabet wall was featured at, please visit https://andreburton8.tumblr.com/post/166952561582/stranger-things-themed-party.
 
+![](https://78.media.tumblr.com/cb8a9d499c976b0b6089dc22d4cf7459/tumblr_inline_oyndp2Z6Yl1vpcotu_500.png)
+
 Here’s a quick summary of the features of stranger_wall.js (if you’re looking to compare this with other alphabet wall code programs):
 
 * The program listens to a Google Firebase instance for new text messages.  It will continually run, process and display new messages in real-time (from Firebase).
